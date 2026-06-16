@@ -1,0 +1,7 @@
+To apply changes:
+kubectl apply -f <file-name>.yaml
+
+Run pipeline:
+tkn pipeline start <pipeline-name> \
+    --showlog \
+    -p <param-name>="<string>"
